@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Order</title>
+  <link rel="stylesheet" href="pizza.css">
+</head>
+<body>
+  <h2>Order Your Pizza</h2>
+
+  <form id="pizzaForm">
+    <label>Customer Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Pizza Type:</label>
+    <select name="type" required>
+      <option value="Margherita">Margherita</option>
+      <option value="Pepperoni">Pepperoni</option>
+      <option value="Hawaiian">Hawaiian</option>
+      <option value="Vegetarian">Vegetarian</option>
+    </select>
+
+    <p><strong>Size:</strong></p>
+    <label><input type="radio" name="size" value="Small" required> Small ($8)</label><br>
+    <label><input type="radio" name="size" value="Medium"> Medium ($12)</label><br>
+    <label><input type="radio" name="size" value="Large"> Large ($16)</label>
+
+    <p><strong>Toppings:</strong></p>
+    <label><input type="checkbox" name="toppings" value="Extra Cheese"> Extra Cheese ($2)</label><br>
+    <label><input type="checkbox" name="toppings" value="Mushrooms"> Mushrooms ($1.5)</label><br>
+    <label><input type="checkbox" name="toppings" value="Olives"> Olives ($1.5)</label><br>
+    <label><input type="checkbox" name="toppings" value="Peppers"> Peppers ($1)</label>
+
+    <label>Quantity:</label>
+    <input type="number" name="quantity" min="1" max="10" value="1" required>
+
+    <label>Delivery Instructions (optional):</label>
+    <textarea name="instructions"></textarea>
+
+    <button type="submit">Confirm Order</button>
+  </form>
+
+  <script src="order.js"></script>
+</body>
+</html>
